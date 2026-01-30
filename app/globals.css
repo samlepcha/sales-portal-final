@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --opclicks-green: #7FD957;
+  --opclicks-cyan: #06D6A0;
+  --opclicks-teal: #0FA37F;
+  --opclicks-dark-teal: #0D8B72;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8f5e9 100%);
+  min-height: 100vh;
+}
+
+* {
+  font-family: 'Poppins', sans-serif;
+}
